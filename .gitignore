@@ -16,5 +16,5 @@ __pycache__/
 *.swp
 *.swo
 .DS_Store
-config.bat
 node_modules
+config.bat
